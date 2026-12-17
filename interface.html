@@ -5,26 +5,22 @@
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
+        <meta name="author" content="Петрова Мария">
         
-        <link rel="canonical" href="https://mariapetrova3009.github.io/ITMO_ICT_WebDevelopment_2026-2027/interface.html">
         <link rel="shortcut icon" href="img/favicon.ico">
-        <title>Пользовательский интерфейс - Администратор гостиницы — лабораторная №3</title>
+        <title>Интерфейсы - Гостиничный сервис · ЛР №4</title>
         <link href="css/bootstrap.min.css" rel="stylesheet">
         <link href="css/fontawesome.min.css" rel="stylesheet">
         <link href="css/brands.min.css" rel="stylesheet">
         <link href="css/solid.min.css" rel="stylesheet">
         <link href="css/v4-font-face.min.css" rel="stylesheet">
-        <link href="css/base.css" rel="stylesheet">
-        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
-        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
-        <script>hljs.highlightAll();</script> 
+        <link href="css/base.css" rel="stylesheet"> 
     </head>
 
     <body>
         <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
             <div class="container">
-                <a class="navbar-brand" href="index.html">Администратор гостиницы — лабораторная №3</a>
+                <a class="navbar-brand" href="index.html">Гостиничный сервис · ЛР №4</a>
                 <!-- Expander button -->
                 <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
@@ -38,22 +34,19 @@
                                 <a href="index.html" class="nav-link">Цель работы</a>
                             </li>
                             <li class="nav-item">
-                                <a href="application.html" class="nav-link">Описание приложения</a>
+                                <a href="task.html" class="nav-link">Постановка задачи</a>
                             </li>
                             <li class="nav-item">
-                                <a href="database.html" class="nav-link">Модели базы данных</a>
+                                <a href="technologies.html" class="nav-link">Технологии</a>
                             </li>
                             <li class="nav-item">
-                                <a href="api.html" class="nav-link">REST API</a>
+                                <a href="implementation.html" class="nav-link">Реализация</a>
                             </li>
                             <li class="nav-item">
-                                <a href="interface.html" class="nav-link active" aria-current="page">Пользовательский интерфейс</a>
+                                <a href="auth.html" class="nav-link">Авторизация</a>
                             </li>
                             <li class="nav-item">
-                                <a href="analytics.html" class="nav-link">Аналитические запросы</a>
-                            </li>
-                            <li class="nav-item">
-                                <a href="quarterly_report.html" class="nav-link">Квартальный отчёт</a>
+                                <a href="interface.html" class="nav-link active" aria-current="page">Интерфейсы</a>
                             </li>
                             <li class="nav-item">
                                 <a href="conclusion.html" class="nav-link">Вывод</a>
@@ -67,12 +60,12 @@
                             </a>
                         </li>
                             <li class="nav-item">
-                                <a rel="prev" href="api.html" class="nav-link">
+                                <a rel="prev" href="auth.html" class="nav-link">
                                     <i class="fa fa-arrow-left"></i> Previous
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a rel="next" href="analytics.html" class="nav-link">
+                                <a rel="next" href="conclusion.html" class="nav-link">
                                     Next <i class="fa fa-arrow-right"></i>
                                 </a>
                             </li>
@@ -94,17 +87,41 @@
     <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
         <ul class="nav flex-column">
             
-            <li class="nav-item" data-bs-level="1"><a href="#5" class="nav-link">5. Пользовательский интерфейс</a>
+            <li class="nav-item" data-bs-level="1"><a href="#section-6" class="nav-link">6. Реализованные интерфейсы</a>
               <ul class="nav flex-column">
-            <li class="nav-item" data-bs-level="2"><a href="#_1" class="nav-link">Номера</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_2" class="nav-link">Гости</a>
+            <li class="nav-item" data-bs-level="2"><a href="#section-6-1" class="nav-link">6.1. Главная страница</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_3" class="nav-link">Заселение</a>
+            <li class="nav-item" data-bs-level="2"><a href="#section-6-2" class="nav-link">6.2. Авторизация</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#section-6-3" class="nav-link">6.3. Регистрация</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#section-6-4" class="nav-link">6.4. Личный кабинет</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#section-6-5" class="nav-link">6.5. Номера</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#section-6-6" class="nav-link">6.6. Гости</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#section-6-7" class="nav-link">6.7. Заселения</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#section-6-8" class="nav-link">6.8. Сотрудники</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#section-6-9" class="nav-link">6.9. Отчёты</a>
               <ul class="nav flex-column">
               </ul>
             </li>
@@ -115,32 +132,67 @@
 </div></div>
                     <div class="col-md-9" role="main">
 
-<h1 id="5">5. Пользовательский интерфейс</h1>
-<p>Для повседневных действий я создала три страницы в общем оформлении с помощью
-Bootstrap. JavaScript загружает данные через REST API и отправляет формы без
-перезагрузки страницы. Результат операции или ошибка отображаются сообщением.</p>
-<h2 id="_1">Номера</h2>
-<p>На странице <code>/</code> выводится таблица номеров с этажом, типом, вместимостью, ценой за ночь
-и телефоном. Ниже расположена форма добавления номера. Этажи и типы загружаются
-из API; перед созданием номера эти справочники должны быть заполнены.</p>
-<p><img alt="Страница гостиничных номеров" src="images/rooms.png" /></p>
-<p><em>Рисунок 1 — Страница гостиничных номеров.</em></p>
-<h2 id="_2">Гости</h2>
-<p>На странице <code>/guests/</code> я разместила список постояльцев и форму регистрации.
-В форме указываются ФИО, серия и номер паспорта, а также город прибытия.
-После сохранения список гостей обновляется.</p>
-<p><img alt="Страница постояльцев" src="images/guests.png" /></p>
-<p><em>Рисунок 2 — Страница постояльцев.</em></p>
-<h2 id="_3">Заселение</h2>
-<p>На странице <code>/check-in/</code> выбираются номер, гости, дата заезда и плановая дата выезда.
-Для выбора нескольких гостей я добавила выпадающий список с чекбоксами и поиском
-по ФИО. Выбор выполняется обычными кликами, а закрытое поле показывает количество
-выбранных гостей. При отправке формы API получает массив их ID.</p>
-<p>После успешного заселения форма очищается. Вместимость номера, корректность дат
-и занятость проверяются на сервере. Выселение, работа с сотрудниками, аналитика
-и квартальный отчёт реализованы через API.</p>
-<p><img alt="Форма заселения" src="images/check-in.png" /></p>
-<p><em>Рисунок 3 — Форма заселения с выбором гостей.</em></p></div>
+<h1 id="section-6">6. Реализованные интерфейсы</h1>
+<h2 id="section-6-1">6.1. Главная страница</h2>
+<p>На главной странице администратор видит общее число номеров, количество свободных и занятых номеров и число проживающих гостей. На схеме номера сгруппированы по этажам и выделены цветом в зависимости от занятости. При выборе номера справа появляются его тип, вместимость и стоимость за ночь. Из этой карточки можно сразу перейти к заселению.</p>
+<p><a href="images/home.png"><img alt="Схема четырёх этажей и сведения о номере 101" src="images/home.png" /></a></p>
+<p><em>Рисунок 1 — Схема четырёх этажей и сведения о номере 101.</em></p>
+<p>На главной странице обычного пользователя отображаются сведения об аккаунте и кнопки для перехода в личный кабинет.</p>
+<p><a href="images/user.png"><img alt="Главная страница обычного пользователя" src="images/user.png" /></a></p>
+<p><em>Рисунок 2 — Главная страница обычного пользователя.</em></p>
+<h2 id="section-6-2">6.2. Авторизация</h2>
+<p>Страница входа предназначена для пользователей, у которых уже есть учётная запись. Чтобы войти в систему, нужно ввести логин и пароль и нажать «Войти». При ошибке на странице появляется сообщение, а после успешного входа открывается главная страница.</p>
+<p><a href="images/login.png"><img alt="Вход в гостиничный сервис" src="images/login.png" /></a></p>
+<p><em>Рисунок 3 — Вход в гостиничный сервис.</em></p>
+<h2 id="section-6-3">6.3. Регистрация</h2>
+<p>На странице регистрации можно создать учётную запись. Для этого нужно указать логин, адрес электронной почты и дважды ввести пароль. Если пароли не совпадают, форма предлагает исправить ошибку. После регистрации появляется ссылка на страницу входа.</p>
+<p><a href="images/register.png"><img alt="Создание учётной записи" src="images/register.png" /></a></p>
+<p><em>Рисунок 4 — Создание учётной записи.</em></p>
+<h2 id="section-6-4">6.4. Личный кабинет</h2>
+<p>В личном кабинете пользователь может проверить и изменить свои учётные данные. В блоке «Личные данные» отображаются текущий логин и электронная почта. Для каждого из этих полей предусмотрена отдельная форма. В блоке «Безопасность» можно задать новый пароль.</p>
+<p><a href="images/profile.png"><img alt="Личные данные и настройки безопасности" src="images/profile.png" /></a></p>
+<p><em>Рисунок 5 — Личные данные и настройки безопасности.</em></p>
+<h2 id="section-6-5">6.5. Номера</h2>
+<p>Страница помогает подобрать номер по вместимости и стоимости проживания. Для каждого номера в таблице указаны этаж, тип, количество мест, цена за ночь и занятость на текущую дату. Список можно отфильтровать по этажу и типу номера. Оба фильтра можно применять одновременно.</p>
+<p><a href="images/rooms.png"><img alt="Номерной фонд и фильтры по этажу и типу" src="images/rooms.png" /></a></p>
+<p><em>Рисунок 6 — Номерной фонд и фильтры по этажу и типу.</em></p>
+<h2 id="section-6-6">6.6. Гости</h2>
+<p>Перед заселением администратор может найти гостя по имени или фамилии. По мере ввода текста в таблице остаются только подходящие записи.</p>
+<p><a href="images/guests.png"><img alt="Поиск и список гостей гостиницы" src="images/guests.png" /></a></p>
+<p><em>Рисунок 7 — Поиск и список гостей гостиницы.</em></p>
+<p>Кнопка «Сведения» открывает карточку гостя, где можно уточнить город прибытия и сверить паспортные данные.</p>
+<p><a href="images/guest.png"><img alt="Карточка выбранного гостя" src="images/guest.png" /></a></p>
+<p><em>Рисунок 8 — Карточка выбранного гостя.</em></p>
+<p>Если гостя ещё нет в списке, администратор заполняет форму «Добавить гостя». После сохранения новая запись появляется в таблице.</p>
+<p><a href="images/guest-form.png"><img alt="Регистрация гостя гостиницы" src="images/guest-form.png" /></a></p>
+<p><em>Рисунок 9 — Регистрация гостя гостиницы.</em></p>
+<h2 id="section-6-7">6.7. Заселения</h2>
+<p>На вкладке «Активные» отображаются заселения, для которых ещё не оформлен выезд. Если плановая дата выезда уже наступила, рядом с записью появляется статус «Ожидает выезда».</p>
+<p><a href="images/stays.png"><img alt="Заселения без зарегистрированного выезда" src="images/stays.png" /></a></p>
+<p><em>Рисунок 10 — Заселения без зарегистрированного выезда.</em></p>
+<p>Для нового заселения администратор указывает даты проживания, выбирает номер и одного или нескольких гостей. Приложение проверяет доступность номера на выбранный период и учитывает его вместимость.</p>
+<p><a href="images/check-in.png"><img alt="Выбор периода, номера и гостей" src="images/check-in.png" /></a></p>
+<p><em>Рисунок 11 — Выбор периода, номера и гостей.</em></p>
+<p>После указания фактической даты выезда запись переходит на вкладку «Завершённые», где её можно найти по номеру комнаты или имени гостя.</p>
+<p><a href="images/history.png"><img alt="Завершённые проживания с фактическими датами выезда" src="images/history.png" /></a></p>
+<p><em>Рисунок 12 — Завершённые проживания с фактическими датами выезда.</em></p>
+<h2 id="section-6-8">6.8. Сотрудники</h2>
+<p>На странице сотрудников администратор видит ФИО, дату приёма на работу, дату увольнения и текущий статус каждого сотрудника. С помощью фильтра можно отдельно посмотреть работающих или уволенных сотрудников.</p>
+<p><a href="images/employees.png"><img alt="Даты приёма, увольнения и статус сотрудников" src="images/employees.png" /></a></p>
+<p><em>Рисунок 13 — Даты приёма, увольнения и статус сотрудников.</em></p>
+<p>Для добавления сотрудника нужно указать фамилию, имя и дату приёма на работу.</p>
+<p><a href="images/employee-form.png"><img alt="Добавление сотрудника" src="images/employee-form.png" /></a></p>
+<p><em>Рисунок 14 — Добавление сотрудника.</em></p>
+<p>Перед увольнением приложение просит подтвердить действие. После подтверждения в таблице сохраняется запись о сотруднике с датой увольнения и статусом «Уволен».</p>
+<p><a href="images/dismiss.png"><img alt="Подтверждение увольнения выбранного сотрудника" src="images/dismiss.png" /></a></p>
+<p><em>Рисунок 15 — Подтверждение увольнения выбранного сотрудника.</em></p>
+<h2 id="section-6-9">6.9. Отчёты</h2>
+<p>Для получения отчёта администратор выбирает год и квартал, затем нажимает «Сформировать отчёт». На странице отображаются общая выручка гостиницы, число гостей и выручка по каждому номеру. Например, за IV квартал 2026 года общая выручка составила 302 000 ₽, из них 23 800 ₽ пришлось на номер 101.</p>
+<p><a href="images/report.png"><img alt="Выручка за IV квартал 2026 года и данные по номерам" src="images/report.png" /></a></p>
+<p><em>Рисунок 16 — Выручка за IV квартал 2026 года и данные по номерам.</em></p>
+<p>В нижней части отчёта показано распределение номеров по этажам. В гостинице четыре этажа, на каждом из которых расположено пять номеров.</p>
+<p><a href="images/floors.png"><img alt="Распределение номеров по этажам в нижней части отчёта" src="images/floors.png" /></a></p>
+<p><em>Рисунок 17 — Распределение номеров по этажам в нижней части отчёта.</em></p></div>
             </div>
         </div>
 

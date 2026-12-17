@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <meta name="author" content="Петрова Мария">
+        
+        <link rel="shortcut icon" href="img/favicon.ico">
+        <title>Реализация - Гостиничный сервис · ЛР №4</title>
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+        <link href="css/fontawesome.min.css" rel="stylesheet">
+        <link href="css/brands.min.css" rel="stylesheet">
+        <link href="css/solid.min.css" rel="stylesheet">
+        <link href="css/v4-font-face.min.css" rel="stylesheet">
+        <link href="css/base.css" rel="stylesheet"> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">Гостиничный сервис · ЛР №4</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="index.html" class="nav-link">Цель работы</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="task.html" class="nav-link">Постановка задачи</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="technologies.html" class="nav-link">Технологии</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="implementation.html" class="nav-link active" aria-current="page">Реализация</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="auth.html" class="nav-link">Авторизация</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="interface.html" class="nav-link">Интерфейсы</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="conclusion.html" class="nav-link">Вывод</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="technologies.html" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="auth.html" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#section-4" class="nav-link">4. Реализация клиентской части</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#react-props" class="nav-link">React-компоненты и props</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#usestate" class="nav-link">Управление состоянием с помощью useState</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#useeffect-axios" class="nav-link">Загрузка данных с помощью useEffect и Axios</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_1" class="nav-link">Работа с формами</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_2" class="nav-link">Маршрутизация</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#cors" class="nav-link">Настройка CORS</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="section-4">4. Реализация клиентской части</h1>
+<h2 id="react-props">React-компоненты и props</h2>
+<p>Я разделила страницы на компоненты. Например, на странице гостей таблица и форма добавления гостя оформлены отдельно. Данные передаются между компонентами через свойства (props).</p>
+<p>Такое разделение позволяет использовать одну и ту же форму при переходе с главной страницы и из списка гостей.</p>
+<p>В этом примере страница передаёт компоненту <code>GuestList</code> список гостей, которые подходят под условия поиска.</p>
+<pre><code class="language-jsx">&lt;GuestList guests={filtered} /&gt;
+</code></pre>
+<h2 id="usestate">Управление состоянием с помощью useState</h2>
+<p>Для хранения поискового запроса на странице гостей я использовала хук <code>useState</code>. Сначала строка поиска пустая, поэтому в таблице видны все гости. При вводе имени или фамилии список обновляется.</p>
+<pre><code class="language-jsx">const [search, setSearch] = useState('')
+</code></pre>
+<h2 id="useeffect-axios">Загрузка данных с помощью useEffect и Axios</h2>
+<p>При открытии страницы гостей хук <code>useEffect</code> запускает загрузку данных. Axios отправляет GET-запрос к серверу. Полученный список сохраняется в состоянии страницы и выводится в таблице.</p>
+<p>После добавления нового гостя страница повторно запрашивает список. На сервере уже есть новая запись, поэтому она появляется в таблице без ручного обновления страницы. Ниже приведена часть запроса из <code>GuestsPage.jsx</code>.</p>
+<pre><code class="language-jsx">api.get('/api/guests/', { signal: controller.signal })
+  .then(response =&gt; setGuests(response.data))
+</code></pre>
+<p>Пока данные загружаются, на странице виден индикатор. Если получить список не удалось, появляется сообщение об ошибке.</p>
+<h2 id="_1">Работа с формами</h2>
+<p>Для добавления гостей и сотрудников я создала формы. Перед отправкой приложение проверяет обязательные поля. Например, для регистрации гостя нужно указать имя, фамилию, паспортные данные и город прибытия. Отчество можно пропустить.</p>
+<p>После заполнения формы данные отправляются на сервер POST-запросом. Если запись сохранена, форма очищается, а на странице появляется обновлённый список.</p>
+<pre><code class="language-jsx">await api.post('/api/guests/', form)
+setForm(emptyForm)
+onGuestCreated()
+</code></pre>
+<h2 id="_2">Маршрутизация</h2>
+<p>Для перехода между страницами я использовала React Router. В файле <code>App.jsx</code> каждому адресу соответствует свой компонент. Например, по адресу <code>/login</code> открывается форма входа, а по адресу <code>/register</code> — форма регистрации.</p>
+<pre><code class="language-jsx">&lt;Route path=&quot;/login&quot; element={&lt;LoginPage /&gt;} /&gt;
+&lt;Route path=&quot;/register&quot; element={&lt;RegisterPage /&gt;} /&gt;
+</code></pre>
+<h2 id="cors">Настройка CORS</h2>
+<p>При локальном запуске клиент и сервер работают на разных портах. Vite запускает клиент на порту 5173, а Django принимает запросы на порту 8000. Чтобы браузер мог получать ответы от Django, я добавила адреса клиентского приложения в список разрешённых источников в <code>settings.py</code>.</p>
+<pre><code class="language-python">CORS_ALLOWED_ORIGINS = [
+    &quot;http://localhost:5173&quot;,
+    &quot;http://127.0.0.1:5173&quot;,
+]
+</code></pre></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = ".",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="js/base.js"></script>
+        <script src="search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>
